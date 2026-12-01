@@ -1,23 +1,23 @@
 {
-  "version": "0.13.0",
-  "notes": "Apply a fixed INR discount when creating or editing an invoice.",
-  "pub_date": "2026-11-26T16:55:05.763Z",
+  "version": "0.14.0",
+  "notes": "- Record purchase and transport expenses, supplier payments, refunds and reversals.\n- Add freight to stock cost when posting a purchase and export filtered expenses as CSV.\n- Search and filter invoices from the improved register.\n\nThe Expenses tab becomes available when enabled for your workspace.",
+  "pub_date": "2026-12-01T19:35:25.502Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTcraExHb2w3TGNJd2VpeFduMmNYcGhmUkhFTmQ1NERFWlJGYTJXWFZoYmRMVzFLaXo4amZ6Y0JSMG1heTBxQ0xkQUc0Qys2bndhTDBRSlNpVmdKMDMvM3MzM1BpZkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzExODMxCWZpbGU6Tm9pcmEgU3BpY2VzXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCjkxOWZBUU10Yk5kNTUzcWpONFdFcXNhWmpuZk1Ldks4QnhQMnRISUNVVy9DT25rZXdrL3Bja1ZSeC9PbEVnNHdKSVRWeEpIMldZNlRnUHdBUG9HSUN3PT0K",
-      "url": "https://github.com/arvin-j/noira-app-releases/releases/download/v0.13.0/Noira-Spices-0.13.0-Windows-x64-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTcraExHb2w3TFo2R3RwVDFrN0c3dGUzKzkzc2lpeis0aDBwUDh3T0tzcEYrcEFTUTFyUXcvUXVtRUtCRFBwQzVWeU9aWXRNNDhpRGVFVXBWRzRUMU5kSVVyNVRjQkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUzMjkzCWZpbGU6Tm9pcmEgU3BpY2VzXzAuMTQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4wCnJ3eDJQdTBLMk9kWndsZXptbEd5VXJ4bEkrc3ZTTTJZRlNHUXAwY0NUN0dZcmtvNDFIdzJWb0kvenM0V3hqK09GZ3NMZ2VVZWJxWkxTSmp1eWVsd0R3PT0K",
+      "url": "https://github.com/arvin-j/noira-app-releases/releases/download/v0.14.0/Noira-Spices-0.14.0-Windows-x64-Setup.exe"
     },
     "android-aarch64": {
-      "url": "https://github.com/arvin-j/noira-app-releases/releases/download/v0.13.0/Noira-Spices-0.13.0-Android-Test.apk",
-      "sha256": "3f8fc006f1f49f193a80f3a1a8e8cde3d97b55090b1282d64f01ed4ea7612774",
-      "size": 14577482,
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTcraExHb2w3TFJzVzFuY1BRQzh6VTdycWdTQ2NHbnVIc04ya3VSU3lPc0pObFdVVUQ1aFU4V1VyRjVpd0tjR0NLSk5hWXlhNllNQkJNdTg0azIzSVBWZW43eE1nblFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzEyMTA2CWZpbGU6YXBwLWFybTY0LXJlbGVhc2UuYXBrCXZlcnNpb246MC4xMy4wCnNsdWhBbCt3RThEeFFzaDRuSGczWUNQaitUQmlIZnBUZXhEbUYvZEMyYkFmclZGRU94dExyM0JEd2MrK2VPK1lOa3hZQTZMM2NFZnFLRm9qVXphNUFBPT0K"
+      "url": "https://github.com/arvin-j/noira-app-releases/releases/download/v0.14.0/Noira-Spices-0.14.0-Android-Test.apk",
+      "sha256": "d1ab7fde33f8d1f2da41597391094b33f4db9cfdef198c998766830198fc1b3a",
+      "size": 14870850,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTcraExHb2w3TFFzV21hb1NoZjYvbTV4TDVxWHd1YjNFTHVKcEs1c1FhYVpSYmF0Mk9TUXY5elFYL2I3NHJtVGpWLzhIRU5IU1kvVkhyWUw3RGN1UzZPb0MwRnMrWVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUzNzI1CWZpbGU6YXBwLWFybTY0LXJlbGVhc2UuYXBrCXZlcnNpb246MC4xNC4wClRDWnRNdzFITlBQSzhQVXFzU2ppeWJ3L2dDbkFpRC8zWlZiamtEMkVsZDFXNnU1aGhvUjdYb01IN2VHKzQ0VHliRzRJWSt6MUIySmNtYjRXaHZoVEF3PT0K"
     },
     "android-x86_64": {
-      "url": "https://github.com/arvin-j/noira-app-releases/releases/download/v0.13.0/Noira-Spices-0.13.0-Android-x86_64-Test.apk",
-      "sha256": "b77a6625dd5f89333cf049ef5d1c6da48d47a2b0b224659f098fb0c7ff630764",
-      "size": 14251135,
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTcraExHb2w3TGJKMEU5a3o3NGFtYTZEV25yMzhqSElTd3dZT3pxaGJwZUtDMzRyZVFYbFpRZXgvL0hscUFqRTltNmZIVGpPYm9Sb250eUE4ZzN0Y2NlTXpqWmt3b1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzEyMTA2CWZpbGU6YXBwLXg4Nl82NC1yZWxlYXNlLmFwawl2ZXJzaW9uOjAuMTMuMApaamJQUHAvMGNrc0JDME4wcnRwK0pidVB6MTJIMm1UYU4vS2k3RWdlR1BBeWcrdVdaNHd2aVFQS3JhUnpYOGc5TTR4aVM3dE5qZS9nZjZqMzFhZEpDUT09Cg=="
+      "url": "https://github.com/arvin-j/noira-app-releases/releases/download/v0.14.0/Noira-Spices-0.14.0-Android-x86_64-Test.apk",
+      "sha256": "bc59ad9c2630c1055de33207b5763fcd9e525d5ef3bb9d2cb223225cc6bda142",
+      "size": 14569575,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTcraExHb2w3TGQyZmF1R1ZaRnVkcmVBNzdQa3pUL21Rc1k3RDdXTkU4SjFBeGp3TVQ2MllXbGM5RW5yemd3TEVxNVExOWhTYmVkV0pxUUNsUWtsZVh4NEt3N0Y1N2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUzNzI2CWZpbGU6YXBwLXg4Nl82NC1yZWxlYXNlLmFwawl2ZXJzaW9uOjAuMTQuMApOQW9peTVCNUI4N29aUEFGUnJmejdadW1HRlFUcGJJd0JKWVkxTkNaOFZUY3ZLNFlTRENxTGhXMlRJTGpmQUdBdjh4ZmtaejRHYWF3UXc0bTZ6R29EZz09Cg=="
     }
   }
 }
